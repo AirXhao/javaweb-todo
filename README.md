@@ -13,7 +13,7 @@ Servlet / JSP / Filter / Listener / JDBC / MySQL
 - 在线人数统计
 
 ## 本地运行
-1. 导入 MySQL 数据库脚本
+1. 导入 schema.sql（在 MySQL 命令行执行 source 路径，或用图形界面导入）
 2. 设置环境变量 DB_PASSWORD 为你的 MySQL 密码
 3. 部署到 Tomcat
 
